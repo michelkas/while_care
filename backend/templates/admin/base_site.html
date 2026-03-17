@@ -1,0 +1,148 @@
+{% extends 'admin/base_site.html' %}
+
+{% block extrahead %}
+{{block.super}}
+
+<style>
+
+	:root {
+    --primary: #007dbbd8;
+    --secondary: #02283a;
+    --accent: #eeeeee;
+    --primary-fg: #fff;
+
+    --body-fg: #333;
+    --body-bg: #fff;
+    --body-quiet-color: #666;
+    --body-medium-color: #444;
+    --body-loud-color: #000;
+
+    --header-color: #ffc;
+    --header-branding-color: var(--accent);
+    --header-bg: var(--secondary);
+    --header-link-color: var(--primary-fg);
+
+    --breadcrumbs-fg: #c4dce8;
+    --breadcrumbs-link-fg: var(--body-bg);
+    --breadcrumbs-bg: #264b5d;
+
+    --link-fg: #417893;
+    --link-hover-color: #036;
+    --link-selected-fg: var(--secondary);
+
+    --hairline-color: #e8e8e8;
+    --border-color: #ccc;
+
+    --error-fg: #ba2121;
+
+    --message-debug-bg: #efefef;
+    --message-debug-icon: url(../img/icon-debug.svg);
+    --message-info-bg: #ccefff;
+    --message-info-icon: url(../img/icon-info.svg);
+    --message-success-bg: #dfd;
+    --message-success-icon: url(../img/icon-yes.svg);
+    --message-warning-bg: #ffc;
+    --message-warning-icon: url(../img/icon-alert.svg);
+    --message-error-bg: #ffefef;
+    --message-error-icon: url(../img/icon-no.svg);
+
+    --darkened-bg: #f8f8f8; /* A bit darker than --body-bg */
+    --selected-bg: #e4e4e4; /* E.g. selected table cells */
+    --selected-row: #ffc;
+
+    --button-fg: #fff;
+    --button-bg: var(--secondary);
+    --button-hover-bg: #205067;
+    --default-button-bg: #205067;
+    --default-button-hover-bg: var(--secondary);
+    --close-button-bg: #747474;
+    --close-button-hover-bg: #333;
+    --delete-button-bg: #ba2121;
+    --delete-button-hover-bg: #a41515;
+
+    --object-tools-fg: var(--button-fg);
+    --object-tools-bg: var(--close-button-bg);
+    --object-tools-hover-bg: var(--close-button-hover-bg);
+
+    --font-family-primary:
+        "Segoe UI",
+        system-ui,
+        Roboto,
+        "Helvetica Neue",
+        Arial,
+        sans-serif,
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        "Noto Color Emoji";
+    --font-family-monospace:
+        ui-monospace,
+        Menlo,
+        Monaco,
+        "Cascadia Mono",
+        "Segoe UI Mono",
+        "Roboto Mono",
+        "Oxygen Mono",
+        "Ubuntu Monospace",
+        "Source Code Pro",
+        "Fira Mono",
+        "Droid Sans Mono",
+        "Courier New",
+        monospace,
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+    color-scheme: light;
+}
+
+/*	#header {
+		background: #000000;
+	}
+
+	#header a:link,
+	#header a:visited {
+		color: #ffff
+	}
+
+	#header #breading
+
+	div.breadcrumbs {
+		background: #111111
+	}
+
+	.submit-row input, input[type="submit"]{
+			background: #116306;
+			border-color: #000000;
+		} 
+
+	.theme-toggle {
+		background: #000000 !important;
+	}
+
+	button #theme-toggle {
+		background: #000000 !important;
+	}
+	.nav-global {
+		background: #000000 !important;
+		color: #000000 !important;
+	}
+	.nav-global a {
+		background: #000000 !important;
+		color: #000000 !important;
+	}
+	.nav-global a.selected{
+		background: #000000 !important;
+	}
+
+*/
+
+
+/* HEADER */
+
+</style>
+
+
+
+{% endblock %}
